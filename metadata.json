@@ -1,0 +1,6 @@
+{
+  "name": "LinguaConnect – Smart Language Translator",
+  "description": "An AI-powered language translation tool supporting English, Telugu, Hindi, Tamil, Kannada, Malayalam, Spanish, French, German, Japanese, and Chinese with auto-detection, text-to-speech, and translation history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
